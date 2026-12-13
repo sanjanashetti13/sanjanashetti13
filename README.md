@@ -50,7 +50,6 @@ Through internships, freelance work, research, and hackathons, I've developed pr
 - Third Place — Samved Hackathon 2026
 - Top 25 Teams among 500+ nationwide participants
 - Research Internship at Traction Layer AI
-- Project Internship at Infosys
 - Freelance Full-Stack Developer at Klean Tech Systems
 
 ---
@@ -85,7 +84,6 @@ Through internships, freelance work, research, and hackathons, I've developed pr
 
 ```text
 REST APIs
-Microservices
 Machine Learning
 Retrieval-Augmented Generation (RAG)
 LLMs
@@ -93,85 +91,8 @@ XGBoost
 Blockchain
 MQTT
 Docker
-CI/CD
+
 ```
-
----
-
-# Featured Projects
-
-## SmartQuote
-
-Production SaaS platform developed for quotation and invoice automation.
-
-**Highlights**
-
-- Managed over 1,000 products
-- Reduced quotation preparation time by 80%
-- Automated GST calculations
-- Bulk Excel import
-- Invoice and customer management
-
-**Tech**
-
-```text
-React • Node.js • MongoDB • Vercel
-```
-
----
-
-## Ambient AI Clinical Documentation
-
-Clinical documentation platform developed during my research internship.
-
-**Highlights**
-
-- Multilingual Speech-to-Text
-- Speaker Diarization
-- SOAP Note Generation
-- Multi-Agent Retrieval-Augmented Generation
-- Privacy-aware clinical workflows
-
-**Tech**
-
-```text
-Python • FastAPI • LangChain • RAG
-```
-
----
-
-## AI-Assisted Bitcoin Candidate Block Construction
-
-Machine learning framework for optimizing Bitcoin candidate block construction using more than 11 million historical transactions.
-
-**Highlights**
-
-- Transaction ranking
-- Confirmation latency prediction
-- Candidate block optimization
-- FastAPI dashboard
-- XGBoost models
-
-**Tech**
-
-```text
-Python • XGBoost • FastAPI • Streamlit
-```
-
----
-
-## Decentralized Slot Booking System
-
-Distributed booking platform developed during the Infosys Project Internship.
-
-**Highlights**
-
-- Microservices architecture
-- Service discovery
-- Gateway, BAP and BPP services
-- Distributed communication
-
-**Tech**
 
 ```text
 Node.js • PostgreSQL • Beckn Protocol
@@ -205,8 +126,6 @@ Open5GS • UERANSIM • Mininet-WiFi • Linux
 |-----------|--------------|----------|
 | Full-Stack Developer | Klean Tech Systems | May 2026 |
 | AI Research Intern | Traction Layer AI | Sep 2025 – Mar 2026 |
-| Project Intern | Infosys | Aug 2025 – Jan 2026 |
-
 ---
 
 # Achievements
