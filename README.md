@@ -31,8 +31,7 @@ Building scalable software, intelligent systems, and real-world applications.
 
 # About Me
 
-I'm a Computer Science Engineering undergraduate at **KLE Technological University**, pursuing my Bachelor's degree with a CGPA of **8.23/10**.
-
+I'm a Computer Science Engineering undergraduate at **KLE Technological University**
 I have hands-on experience building software solutions through research internships, freelance development, and hackathons.
 
 My primary areas of interest include:
